@@ -1,0 +1,14 @@
+com\imctracker\dao\ConexionBD.class
+com\imctracker\modelo\MedicionIMC.class
+com\imctracker\rest\MedicionRestService$LocalDateAdapter.class
+com\imctracker\dao\UsuarioDAO.class
+com\imctracker\servlet\RegistroServlet.class
+com\imctracker\dao\MedicionDAO.class
+com\imctracker\servlet\CalcularIMCServlet.class
+com\imctracker\servlet\LogoutServlet.class
+com\imctracker\modelo\Persona.class
+com\imctracker\servlet\LoginServlet.class
+com\imctracker\util\Validador.class
+com\imctracker\filtro\AuthFilter.class
+com\imctracker\util\CalculadoraIMC.class
+com\imctracker\rest\MedicionRestService.class

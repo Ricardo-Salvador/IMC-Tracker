@@ -1,0 +1,13 @@
+C:\Users\Admin\Documents\Tareas\Computacion en Java Avanzado\Evidencia Final\imc-tracker\src\main\java\com\imctracker\dao\ConexionBD.java
+C:\Users\Admin\Documents\Tareas\Computacion en Java Avanzado\Evidencia Final\imc-tracker\src\main\java\com\imctracker\dao\MedicionDAO.java
+C:\Users\Admin\Documents\Tareas\Computacion en Java Avanzado\Evidencia Final\imc-tracker\src\main\java\com\imctracker\dao\UsuarioDAO.java
+C:\Users\Admin\Documents\Tareas\Computacion en Java Avanzado\Evidencia Final\imc-tracker\src\main\java\com\imctracker\filtro\AuthFilter.java
+C:\Users\Admin\Documents\Tareas\Computacion en Java Avanzado\Evidencia Final\imc-tracker\src\main\java\com\imctracker\modelo\MedicionIMC.java
+C:\Users\Admin\Documents\Tareas\Computacion en Java Avanzado\Evidencia Final\imc-tracker\src\main\java\com\imctracker\modelo\Persona.java
+C:\Users\Admin\Documents\Tareas\Computacion en Java Avanzado\Evidencia Final\imc-tracker\src\main\java\com\imctracker\rest\MedicionRestService.java
+C:\Users\Admin\Documents\Tareas\Computacion en Java Avanzado\Evidencia Final\imc-tracker\src\main\java\com\imctracker\servlet\CalcularIMCServlet.java
+C:\Users\Admin\Documents\Tareas\Computacion en Java Avanzado\Evidencia Final\imc-tracker\src\main\java\com\imctracker\servlet\LoginServlet.java
+C:\Users\Admin\Documents\Tareas\Computacion en Java Avanzado\Evidencia Final\imc-tracker\src\main\java\com\imctracker\servlet\LogoutServlet.java
+C:\Users\Admin\Documents\Tareas\Computacion en Java Avanzado\Evidencia Final\imc-tracker\src\main\java\com\imctracker\servlet\RegistroServlet.java
+C:\Users\Admin\Documents\Tareas\Computacion en Java Avanzado\Evidencia Final\imc-tracker\src\main\java\com\imctracker\util\CalculadoraIMC.java
+C:\Users\Admin\Documents\Tareas\Computacion en Java Avanzado\Evidencia Final\imc-tracker\src\main\java\com\imctracker\util\Validador.java

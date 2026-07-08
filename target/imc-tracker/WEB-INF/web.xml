@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    web.xml - Descriptor de despliegue de la aplicación web IMC Tracker
+    Define la configuración del contenedor de servlets (Servlet 4.0)
+-->
+<web-app xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee
+                             http://xmlns.jcp.org/xml/ns/javaee/web-app_4_0.xsd"
+         version="4.0">
+
+    <!-- Nombre descriptivo de la aplicación -->
+    <display-name>IMC Tracker</display-name>
+    <description>Aplicación web para el cálculo y seguimiento del Índice de Masa Corporal</description>
+
+    <!--
+        Página de bienvenida: se muestra cuando el usuario accede
+        a la raíz de la aplicación sin especificar un recurso concreto
+    -->
+    <welcome-file-list>
+        <welcome-file>index.jsp</welcome-file>
+    </welcome-file-list>
+
+    <!--
+        Páginas de error personalizadas:
+        Redirigen al usuario a una página amigable en lugar de mostrar
+        los mensajes de error predeterminados del servidor
+    -->
+
+    <!-- Error 404 - Recurso no encontrado -->
+    <error-page>
+        <error-code>404</error-code>
+        <location>/error.jsp</location>
+    </error-page>
+
+    <!-- Error 500 - Error interno del servidor -->
+    <error-page>
+        <error-code>500</error-code>
+        <location>/error.jsp</location>
+    </error-page>
+
+</web-app>

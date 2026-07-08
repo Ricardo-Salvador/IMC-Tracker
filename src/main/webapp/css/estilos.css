@@ -1,0 +1,549 @@
+/* ==========================================================
+   IMC Tracker — Hoja de estilos principal
+   Paleta: azul #1565C0 · verde #2E7D32 · naranja #FF9800
+           rojo #E53935 · fondo #F5F7FA
+   ========================================================== */
+
+/* ---------- Reset y base ---------- */
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background-color: #F5F7FA;
+    color: #333;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+a {
+    color: #1565C0;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+a:hover {
+    color: #0D47A1;
+    text-decoration: underline;
+}
+
+/* ---------- Navbar ---------- */
+.navbar {
+    background-color: #1565C0;
+    color: #fff;
+    padding: 0.75rem 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar .logo {
+    font-size: 1.35rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.navbar .logo span {
+    font-weight: 300;
+    opacity: 0.85;
+}
+
+.navbar a {
+    color: #fff;
+    font-weight: 500;
+    transition: opacity 0.2s ease;
+}
+
+.navbar a:hover {
+    opacity: 0.85;
+    text-decoration: none;
+    color: #fff;
+}
+
+.navbar-actions {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+/* ---------- Contenedor centrado ---------- */
+.container {
+    width: 100%;
+    max-width: 500px;
+    margin: 2.5rem auto;
+    padding: 0 1rem;
+    flex: 1;
+}
+
+.container-wide {
+    max-width: 800px;
+}
+
+/* ---------- Tarjeta ---------- */
+.card {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+    padding: 2rem;
+    margin-bottom: 1.5rem;
+}
+
+.card-header {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.card-header h1,
+.card-header h2 {
+    color: #1565C0;
+    margin-bottom: 0.35rem;
+}
+
+.card-header p {
+    color: #666;
+    font-size: 0.95rem;
+}
+
+/* ---------- Formularios ---------- */
+.form-group {
+    margin-bottom: 1.15rem;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 0.3rem;
+    font-size: 0.9rem;
+    color: #444;
+}
+
+.form-group input[type="text"],
+.form-group input[type="password"],
+.form-group input[type="number"],
+.form-group select {
+    width: 100%;
+    padding: 0.65rem 0.85rem;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    background: #FAFBFC;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: #1565C0;
+    box-shadow: 0 0 0 3px rgba(21, 101, 192, 0.15);
+}
+
+/* Radio buttons */
+.radio-group {
+    display: flex;
+    gap: 1.25rem;
+    margin-top: 0.35rem;
+}
+
+.radio-group label {
+    font-weight: 400;
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+    cursor: pointer;
+}
+
+.radio-group input[type="radio"] {
+    accent-color: #1565C0;
+}
+
+/* ---------- Botones ---------- */
+.btn {
+    display: inline-block;
+    padding: 0.7rem 1.5rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    text-align: center;
+    transition: background-color 0.25s ease, transform 0.15s ease, box-shadow 0.25s ease;
+    text-decoration: none;
+}
+
+.btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    text-decoration: none;
+}
+
+.btn:active {
+    transform: translateY(0);
+}
+
+.btn-primary {
+    background-color: #1565C0;
+    color: #fff;
+}
+
+.btn-primary:hover {
+    background-color: #0D47A1;
+    color: #fff;
+}
+
+.btn-success {
+    background-color: #2E7D32;
+    color: #fff;
+}
+
+.btn-success:hover {
+    background-color: #1B5E20;
+    color: #fff;
+}
+
+.btn-danger {
+    background-color: #E53935;
+    color: #fff;
+}
+
+.btn-danger:hover {
+    background-color: #C62828;
+    color: #fff;
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: #1565C0;
+    border: 2px solid #1565C0;
+}
+
+.btn-outline:hover {
+    background-color: #1565C0;
+    color: #fff;
+}
+
+.btn-block {
+    display: block;
+    width: 100%;
+}
+
+.btn-group {
+    display: flex;
+    gap: 0.75rem;
+    justify-content: center;
+    margin-top: 1rem;
+}
+
+/* ---------- Alertas ---------- */
+.alert {
+    padding: 0.75rem 1rem;
+    border-radius: 8px;
+    margin-bottom: 1.25rem;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.alert-error {
+    background-color: #FFEBEE;
+    color: #C62828;
+    border: 1px solid #EF9A9A;
+}
+
+.alert-success {
+    background-color: #E8F5E9;
+    color: #1B5E20;
+    border: 1px solid #A5D6A7;
+}
+
+.alert ul {
+    margin: 0.25rem 0 0 1.25rem;
+    padding: 0;
+}
+
+.alert ul li {
+    margin-bottom: 0.15rem;
+}
+
+/* ---------- Resultado IMC (tarjeta) ---------- */
+.resultado-imc {
+    text-align: center;
+    padding: 1.5rem;
+    border-radius: 10px;
+    margin-bottom: 1.5rem;
+}
+
+.resultado-imc .imc-valor {
+    font-size: 2.8rem;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.resultado-imc .imc-clasificacion {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-top: 0.35rem;
+}
+
+/* Colores según clasificación */
+.resultado-normal {
+    background-color: #E8F5E9;
+    border: 2px solid #2E7D32;
+}
+
+.resultado-normal .imc-valor,
+.resultado-normal .imc-clasificacion {
+    color: #2E7D32;
+}
+
+.resultado-sobrepeso {
+    background-color: #FFF3E0;
+    border: 2px solid #FF9800;
+}
+
+.resultado-sobrepeso .imc-valor,
+.resultado-sobrepeso .imc-clasificacion {
+    color: #E65100;
+}
+
+.resultado-obesidad {
+    background-color: #FFEBEE;
+    border: 2px solid #E53935;
+}
+
+.resultado-obesidad .imc-valor,
+.resultado-obesidad .imc-clasificacion {
+    color: #E53935;
+}
+
+.resultado-bajo-peso {
+    background-color: #E3F2FD;
+    border: 2px solid #1565C0;
+}
+
+.resultado-bajo-peso .imc-valor,
+.resultado-bajo-peso .imc-clasificacion {
+    color: #1565C0;
+}
+
+/* ---------- Tablas ---------- */
+.table-wrapper {
+    overflow-x: auto;
+    margin-top: 1rem;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+}
+
+table thead {
+    background-color: #1565C0;
+    color: #fff;
+}
+
+table thead th {
+    padding: 0.75rem 0.85rem;
+    text-align: left;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+table tbody tr {
+    transition: background-color 0.2s ease;
+}
+
+table tbody tr:nth-child(even) {
+    background-color: #F0F4F8;
+}
+
+table tbody tr:hover {
+    background-color: #E3F2FD;
+}
+
+table tbody td {
+    padding: 0.65rem 0.85rem;
+    border-bottom: 1px solid #E0E0E0;
+}
+
+/* ---------- Badges de clasificación ---------- */
+.badge {
+    display: inline-block;
+    padding: 0.25rem 0.65rem;
+    border-radius: 20px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+}
+
+.badge-normal {
+    background-color: #E8F5E9;
+    color: #2E7D32;
+}
+
+.badge-sobrepeso {
+    background-color: #FFF3E0;
+    color: #E65100;
+}
+
+.badge-obesidad {
+    background-color: #FFEBEE;
+    color: #E53935;
+}
+
+.badge-bajo-peso {
+    background-color: #E3F2FD;
+    color: #1565C0;
+}
+
+/* ---------- Página de bienvenida ---------- */
+.hero {
+    text-align: center;
+    padding: 3rem 1rem;
+}
+
+.hero .logo-grande {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: #1565C0;
+    margin-bottom: 0.5rem;
+}
+
+.hero .logo-grande .icono {
+    font-size: 2.2rem;
+}
+
+.hero .subtitulo {
+    color: #666;
+    font-size: 1.05rem;
+    max-width: 380px;
+    margin: 0 auto 2rem;
+    line-height: 1.5;
+}
+
+/* ---------- Página de error ---------- */
+.error-page {
+    text-align: center;
+    padding: 4rem 1rem;
+}
+
+.error-page .error-code {
+    font-size: 5rem;
+    font-weight: 800;
+    color: #E53935;
+    line-height: 1;
+}
+
+.error-page .error-message {
+    font-size: 1.15rem;
+    color: #666;
+    margin: 1rem 0 2rem;
+}
+
+/* ---------- Sección del dashboard ---------- */
+.section-title {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 0.75rem;
+    padding-bottom: 0.35rem;
+    border-bottom: 2px solid #E0E0E0;
+}
+
+.saludo {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #1565C0;
+    margin-bottom: 0.25rem;
+}
+
+/* Texto de enlace inferior */
+.text-center {
+    text-align: center;
+}
+
+.link-secundario {
+    display: block;
+    text-align: center;
+    margin-top: 1.25rem;
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.link-secundario a {
+    font-weight: 600;
+}
+
+/* Spinner de carga para la tabla */
+.spinner {
+    text-align: center;
+    padding: 2rem;
+    color: #999;
+    font-style: italic;
+}
+
+/* ---------- Footer ---------- */
+.footer {
+    text-align: center;
+    padding: 1.25rem;
+    font-size: 0.8rem;
+    color: #999;
+    margin-top: auto;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 576px) {
+    .container {
+        margin: 1.5rem auto;
+    }
+
+    .card {
+        padding: 1.25rem;
+    }
+
+    .hero .logo-grande {
+        font-size: 2rem;
+    }
+
+    .btn-group {
+        flex-direction: column;
+    }
+
+    .btn-group .btn {
+        width: 100%;
+    }
+
+    .radio-group {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    table {
+        font-size: 0.82rem;
+    }
+
+    table thead th,
+    table tbody td {
+        padding: 0.5rem 0.6rem;
+    }
+}

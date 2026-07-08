@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    pom.xml - Archivo de configuración Maven para IMC Tracker
+    Aplicación web Java (Servlets + JSP) para cálculo de Índice de Masa Corporal
+-->
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0
+                             http://maven.apache.org/xsd/maven-4.0.0.xsd">
+
+    <modelVersion>4.0.0</modelVersion>
+
+    <!-- Coordenadas del proyecto -->
+    <groupId>com.imctracker</groupId>
+    <artifactId>imc-tracker</artifactId>
+    <version>1.0</version>
+    <packaging>war</packaging>
+
+    <name>IMC Tracker</name>
+    <description>Aplicación web para el cálculo y seguimiento del Índice de Masa Corporal</description>
+
+    <!-- Propiedades del proyecto -->
+    <properties>
+        <!-- Codificación de archivos fuente -->
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
+
+        <!-- Versión de Java -->
+        <maven.compiler.source>17</maven.compiler.source>
+        <maven.compiler.target>17</maven.compiler.target>
+    </properties>
+
+    <!-- Dependencias del proyecto -->
+    <dependencies>
+
+        <!-- API de Servlets 4.0.1 (proporcionada por el servidor de aplicaciones) -->
+        <dependency>
+            <groupId>javax.servlet</groupId>
+            <artifactId>javax.servlet-api</artifactId>
+            <version>4.0.1</version>
+            <scope>provided</scope>
+        </dependency>
+
+        <!-- API de JSP 2.3.3 (proporcionada por el servidor de aplicaciones) -->
+        <dependency>
+            <groupId>javax.servlet.jsp</groupId>
+            <artifactId>javax.servlet.jsp-api</artifactId>
+            <version>2.3.3</version>
+            <scope>provided</scope>
+        </dependency>
+
+        <!-- JSTL 1.2 - Biblioteca de etiquetas estándar para JSP -->
+        <dependency>
+            <groupId>javax.servlet</groupId>
+            <artifactId>jstl</artifactId>
+            <version>1.2</version>
+        </dependency>
+
+        <!-- Conector MySQL 8.0.33 - Driver JDBC para la base de datos -->
+        <dependency>
+            <groupId>com.mysql</groupId>
+            <artifactId>mysql-connector-j</artifactId>
+            <version>8.0.33</version>
+        </dependency>
+
+        <!-- Gson 2.10.1 - Biblioteca para serialización/deserialización JSON -->
+        <dependency>
+            <groupId>com.google.code.gson</groupId>
+            <artifactId>gson</artifactId>
+            <version>2.10.1</version>
+        </dependency>
+
+    </dependencies>
+
+    <!-- Configuración de compilación -->
+    <build>
+        <!-- Nombre final del archivo WAR generado -->
+        <finalName>imc-tracker</finalName>
+
+        <plugins>
+            <!-- Plugin para empaquetar la aplicación como WAR -->
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-war-plugin</artifactId>
+                <version>3.3.2</version>
+                <configuration>
+                    <!-- No fallar si no existe web.xml (útil con configuración por anotaciones) -->
+                    <failOnMissingWebXml>false</failOnMissingWebXml>
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
+
+</project>
